@@ -1,0 +1,801 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+      <Schema Namespace="GestionEventosAcademicosModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+        <EntityType Name="Ambiente">
+          <Key>
+            <PropertyRef Name="ambienteID" />
+          </Key>
+          <Property Name="ambienteID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="nombreAmbiente" Type="nvarchar" MaxLength="100" Nullable="false" />
+          <Property Name="capacidadMaxima" Type="int" Nullable="false" />
+          <Property Name="sedeID" Type="int" Nullable="false" />
+          <Property Name="Eliminado" Type="bit" Nullable="false" />
+        </EntityType>
+        <EntityType Name="Asistencia">
+          <Key>
+            <PropertyRef Name="asistenciaID" />
+          </Key>
+          <Property Name="asistenciaID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="fechaHoraCheckIn" Type="datetime2" Precision="7" Nullable="false" />
+          <Property Name="validacionPresencial" Type="bit" Nullable="false" />
+          <Property Name="inscripcionID" Type="int" Nullable="false" />
+        </EntityType>
+        <EntityType Name="Carrera">
+          <Key>
+            <PropertyRef Name="carreraID" />
+          </Key>
+          <Property Name="carreraID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="nombreCarrera" Type="nvarchar" MaxLength="150" Nullable="false" />
+          <Property Name="facultad" Type="nvarchar" MaxLength="150" Nullable="false" />
+          <Property Name="Eliminado" Type="bit" Nullable="false" />
+        </EntityType>
+        <EntityType Name="Categoria">
+          <Key>
+            <PropertyRef Name="categoriaID" />
+          </Key>
+          <Property Name="categoriaID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="nombreCategoria" Type="nvarchar" MaxLength="100" Nullable="false" />
+          <Property Name="Eliminado" Type="bit" Nullable="false" />
+        </EntityType>
+        <EntityType Name="Evaluacion">
+          <Key>
+            <PropertyRef Name="evaluacionID" />
+          </Key>
+          <Property Name="evaluacionID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="calificacionEstrella" Type="int" Nullable="false" />
+          <Property Name="comentarioFeedback" Type="nvarchar(max)" />
+          <Property Name="fechaEmision" Type="datetime2" Precision="7" Nullable="false" />
+          <Property Name="asistenciaID" Type="int" Nullable="false" />
+        </EntityType>
+        <EntityType Name="Evento">
+          <Key>
+            <PropertyRef Name="eventoID" />
+          </Key>
+          <Property Name="eventoID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="tituloPrincipal" Type="nvarchar" MaxLength="200" Nullable="false" />
+          <Property Name="descripcionEvento" Type="nvarchar(max)" />
+          <Property Name="categoriaID" Type="int" Nullable="false" />
+          <Property Name="ponenteID" Type="int" Nullable="false" />
+          <Property Name="Eliminado" Type="bit" Nullable="false" />
+        </EntityType>
+        <EntityType Name="Inscripcion">
+          <Key>
+            <PropertyRef Name="inscripcionID" />
+          </Key>
+          <Property Name="inscripcionID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="fechaRegistro" Type="datetime2" Precision="7" Nullable="false" />
+          <Property Name="estadoInscripcion" Type="varchar" MaxLength="20" Nullable="false" />
+          <Property Name="usuarioID" Type="int" Nullable="false" />
+          <Property Name="instanciaID" Type="int" Nullable="false" />
+        </EntityType>
+        <EntityType Name="InstanciaEvento">
+          <Key>
+            <PropertyRef Name="instanciaID" />
+          </Key>
+          <Property Name="instanciaID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="fechaHoraInicio" Type="datetime2" Precision="7" Nullable="false" />
+          <Property Name="fechaHoraFin" Type="datetime2" Precision="7" Nullable="false" />
+          <Property Name="cuposTotal" Type="int" Nullable="false" />
+          <Property Name="cuposOcupados" Type="int" Nullable="false" />
+          <Property Name="estadoPublicacion" Type="varchar" MaxLength="20" Nullable="false" />
+          <Property Name="semestreAcademico" Type="varchar" MaxLength="10" Nullable="false" />
+          <Property Name="eventoID" Type="int" Nullable="false" />
+          <Property Name="ambienteID" Type="int" Nullable="false" />
+        </EntityType>
+        <EntityType Name="Ponente">
+          <Key>
+            <PropertyRef Name="ponenteID" />
+          </Key>
+          <Property Name="ponenteID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="nombre" Type="nvarchar" MaxLength="100" Nullable="false" />
+          <Property Name="apellido" Type="nvarchar" MaxLength="100" Nullable="false" />
+          <Property Name="correoContacto" Type="nvarchar" MaxLength="150" Nullable="false" />
+          <Property Name="especialidadTematica" Type="nvarchar" MaxLength="150" />
+          <Property Name="Eliminado" Type="bit" Nullable="false" />
+        </EntityType>
+        <EntityType Name="Sede">
+          <Key>
+            <PropertyRef Name="sedeID" />
+          </Key>
+          <Property Name="sedeID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="nombreSede" Type="nvarchar" MaxLength="100" Nullable="false" />
+          <Property Name="direccionFisica" Type="nvarchar" MaxLength="250" Nullable="false" />
+          <Property Name="Eliminado" Type="bit" Nullable="false" />
+        </EntityType>
+        <EntityType Name="Usuario">
+          <Key>
+            <PropertyRef Name="usuarioID" />
+          </Key>
+          <Property Name="usuarioID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="codigoAsignado" Type="nvarchar" MaxLength="20" Nullable="false" />
+          <Property Name="nombre" Type="nvarchar" MaxLength="100" Nullable="false" />
+          <Property Name="apellido" Type="nvarchar" MaxLength="100" Nullable="false" />
+          <Property Name="correoInstitucional" Type="nvarchar" MaxLength="150" Nullable="false" />
+          <Property Name="contrasenia" Type="nvarchar" MaxLength="256" Nullable="false" />
+          <Property Name="rolAcceso" Type="varchar" MaxLength="20" Nullable="false" />
+          <Property Name="sedeID" Type="int" Nullable="false" />
+          <Property Name="carreraID" Type="int" />
+          <Property Name="Eliminado" Type="bit" Nullable="false" />
+        </EntityType>
+        <Association Name="FK_Ambiente_Sede">
+          <End Role="Sede" Type="Self.Sede" Multiplicity="1" />
+          <End Role="Ambiente" Type="Self.Ambiente" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Sede">
+              <PropertyRef Name="sedeID" />
+            </Principal>
+            <Dependent Role="Ambiente">
+              <PropertyRef Name="sedeID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_Asistencia_Inscripcion">
+          <End Role="Inscripcion" Type="Self.Inscripcion" Multiplicity="1" />
+          <End Role="Asistencia" Type="Self.Asistencia" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Inscripcion">
+              <PropertyRef Name="inscripcionID" />
+            </Principal>
+            <Dependent Role="Asistencia">
+              <PropertyRef Name="inscripcionID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_Evaluacion_Asistencia">
+          <End Role="Asistencia" Type="Self.Asistencia" Multiplicity="1" />
+          <End Role="Evaluacion" Type="Self.Evaluacion" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Asistencia">
+              <PropertyRef Name="asistenciaID" />
+            </Principal>
+            <Dependent Role="Evaluacion">
+              <PropertyRef Name="asistenciaID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_Evento_Categoria">
+          <End Role="Categoria" Type="Self.Categoria" Multiplicity="1" />
+          <End Role="Evento" Type="Self.Evento" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Categoria">
+              <PropertyRef Name="categoriaID" />
+            </Principal>
+            <Dependent Role="Evento">
+              <PropertyRef Name="categoriaID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_Evento_Ponente">
+          <End Role="Ponente" Type="Self.Ponente" Multiplicity="1" />
+          <End Role="Evento" Type="Self.Evento" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Ponente">
+              <PropertyRef Name="ponenteID" />
+            </Principal>
+            <Dependent Role="Evento">
+              <PropertyRef Name="ponenteID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_Inscripcion_Instancia">
+          <End Role="InstanciaEvento" Type="Self.InstanciaEvento" Multiplicity="1" />
+          <End Role="Inscripcion" Type="Self.Inscripcion" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="InstanciaEvento">
+              <PropertyRef Name="instanciaID" />
+            </Principal>
+            <Dependent Role="Inscripcion">
+              <PropertyRef Name="instanciaID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_Inscripcion_Usuario">
+          <End Role="Usuario" Type="Self.Usuario" Multiplicity="1" />
+          <End Role="Inscripcion" Type="Self.Inscripcion" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Usuario">
+              <PropertyRef Name="usuarioID" />
+            </Principal>
+            <Dependent Role="Inscripcion">
+              <PropertyRef Name="usuarioID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_Instancia_Ambiente">
+          <End Role="Ambiente" Type="Self.Ambiente" Multiplicity="1" />
+          <End Role="InstanciaEvento" Type="Self.InstanciaEvento" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Ambiente">
+              <PropertyRef Name="ambienteID" />
+            </Principal>
+            <Dependent Role="InstanciaEvento">
+              <PropertyRef Name="ambienteID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_Instancia_Evento">
+          <End Role="Evento" Type="Self.Evento" Multiplicity="1" />
+          <End Role="InstanciaEvento" Type="Self.InstanciaEvento" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Evento">
+              <PropertyRef Name="eventoID" />
+            </Principal>
+            <Dependent Role="InstanciaEvento">
+              <PropertyRef Name="eventoID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_Usuario_Carrera">
+          <End Role="Carrera" Type="Self.Carrera" Multiplicity="0..1" />
+          <End Role="Usuario" Type="Self.Usuario" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Carrera">
+              <PropertyRef Name="carreraID" />
+            </Principal>
+            <Dependent Role="Usuario">
+              <PropertyRef Name="carreraID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_Usuario_Sede">
+          <End Role="Sede" Type="Self.Sede" Multiplicity="1" />
+          <End Role="Usuario" Type="Self.Usuario" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Sede">
+              <PropertyRef Name="sedeID" />
+            </Principal>
+            <Dependent Role="Usuario">
+              <PropertyRef Name="sedeID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityContainer Name="GestionEventosAcademicosModelStoreContainer">
+          <EntitySet Name="Ambiente" EntityType="Self.Ambiente" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Asistencia" EntityType="Self.Asistencia" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Carrera" EntityType="Self.Carrera" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Categoria" EntityType="Self.Categoria" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Evaluacion" EntityType="Self.Evaluacion" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Evento" EntityType="Self.Evento" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Inscripcion" EntityType="Self.Inscripcion" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="InstanciaEvento" EntityType="Self.InstanciaEvento" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Ponente" EntityType="Self.Ponente" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Sede" EntityType="Self.Sede" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Usuario" EntityType="Self.Usuario" Schema="dbo" store:Type="Tables" />
+          <AssociationSet Name="FK_Ambiente_Sede" Association="Self.FK_Ambiente_Sede">
+            <End Role="Sede" EntitySet="Sede" />
+            <End Role="Ambiente" EntitySet="Ambiente" />
+          </AssociationSet>
+          <AssociationSet Name="FK_Asistencia_Inscripcion" Association="Self.FK_Asistencia_Inscripcion">
+            <End Role="Inscripcion" EntitySet="Inscripcion" />
+            <End Role="Asistencia" EntitySet="Asistencia" />
+          </AssociationSet>
+          <AssociationSet Name="FK_Evaluacion_Asistencia" Association="Self.FK_Evaluacion_Asistencia">
+            <End Role="Asistencia" EntitySet="Asistencia" />
+            <End Role="Evaluacion" EntitySet="Evaluacion" />
+          </AssociationSet>
+          <AssociationSet Name="FK_Evento_Categoria" Association="Self.FK_Evento_Categoria">
+            <End Role="Categoria" EntitySet="Categoria" />
+            <End Role="Evento" EntitySet="Evento" />
+          </AssociationSet>
+          <AssociationSet Name="FK_Evento_Ponente" Association="Self.FK_Evento_Ponente">
+            <End Role="Ponente" EntitySet="Ponente" />
+            <End Role="Evento" EntitySet="Evento" />
+          </AssociationSet>
+          <AssociationSet Name="FK_Inscripcion_Instancia" Association="Self.FK_Inscripcion_Instancia">
+            <End Role="InstanciaEvento" EntitySet="InstanciaEvento" />
+            <End Role="Inscripcion" EntitySet="Inscripcion" />
+          </AssociationSet>
+          <AssociationSet Name="FK_Inscripcion_Usuario" Association="Self.FK_Inscripcion_Usuario">
+            <End Role="Usuario" EntitySet="Usuario" />
+            <End Role="Inscripcion" EntitySet="Inscripcion" />
+          </AssociationSet>
+          <AssociationSet Name="FK_Instancia_Ambiente" Association="Self.FK_Instancia_Ambiente">
+            <End Role="Ambiente" EntitySet="Ambiente" />
+            <End Role="InstanciaEvento" EntitySet="InstanciaEvento" />
+          </AssociationSet>
+          <AssociationSet Name="FK_Instancia_Evento" Association="Self.FK_Instancia_Evento">
+            <End Role="Evento" EntitySet="Evento" />
+            <End Role="InstanciaEvento" EntitySet="InstanciaEvento" />
+          </AssociationSet>
+          <AssociationSet Name="FK_Usuario_Carrera" Association="Self.FK_Usuario_Carrera">
+            <End Role="Carrera" EntitySet="Carrera" />
+            <End Role="Usuario" EntitySet="Usuario" />
+          </AssociationSet>
+          <AssociationSet Name="FK_Usuario_Sede" Association="Self.FK_Usuario_Sede">
+            <End Role="Sede" EntitySet="Sede" />
+            <End Role="Usuario" EntitySet="Usuario" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema>
+    </edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="GestionEventosAcademicosModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <EntityType Name="Ambiente">
+          <Key>
+            <PropertyRef Name="ambienteID" />
+          </Key>
+          <Property Name="ambienteID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="nombreAmbiente" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="capacidadMaxima" Type="Int32" Nullable="false" />
+          <Property Name="sedeID" Type="Int32" Nullable="false" />
+          <Property Name="Eliminado" Type="Boolean" Nullable="false" />
+          <NavigationProperty Name="Sede" Relationship="Self.FK_Ambiente_Sede" FromRole="Ambiente" ToRole="Sede" />
+          <NavigationProperty Name="InstanciaEvento" Relationship="Self.FK_Instancia_Ambiente" FromRole="Ambiente" ToRole="InstanciaEvento" />
+        </EntityType>
+        <EntityType Name="Asistencia">
+          <Key>
+            <PropertyRef Name="asistenciaID" />
+          </Key>
+          <Property Name="asistenciaID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="fechaHoraCheckIn" Type="DateTime" Nullable="false" Precision="7" />
+          <Property Name="validacionPresencial" Type="Boolean" Nullable="false" />
+          <Property Name="inscripcionID" Type="Int32" Nullable="false" />
+          <NavigationProperty Name="Inscripcion" Relationship="Self.FK_Asistencia_Inscripcion" FromRole="Asistencia" ToRole="Inscripcion" />
+          <NavigationProperty Name="Evaluacion" Relationship="Self.FK_Evaluacion_Asistencia" FromRole="Asistencia" ToRole="Evaluacion" />
+        </EntityType>
+        <EntityType Name="Carrera">
+          <Key>
+            <PropertyRef Name="carreraID" />
+          </Key>
+          <Property Name="carreraID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="nombreCarrera" Type="String" MaxLength="150" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="facultad" Type="String" MaxLength="150" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="Eliminado" Type="Boolean" Nullable="false" />
+          <NavigationProperty Name="Usuario" Relationship="Self.FK_Usuario_Carrera" FromRole="Carrera" ToRole="Usuario" />
+        </EntityType>
+        <EntityType Name="Categoria">
+          <Key>
+            <PropertyRef Name="categoriaID" />
+          </Key>
+          <Property Name="categoriaID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="nombreCategoria" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="Eliminado" Type="Boolean" Nullable="false" />
+          <NavigationProperty Name="Evento" Relationship="Self.FK_Evento_Categoria" FromRole="Categoria" ToRole="Evento" />
+        </EntityType>
+        <EntityType Name="Evaluacion">
+          <Key>
+            <PropertyRef Name="evaluacionID" />
+          </Key>
+          <Property Name="evaluacionID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="calificacionEstrella" Type="Int32" Nullable="false" />
+          <Property Name="comentarioFeedback" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+          <Property Name="fechaEmision" Type="DateTime" Nullable="false" Precision="7" />
+          <Property Name="asistenciaID" Type="Int32" Nullable="false" />
+          <NavigationProperty Name="Asistencia" Relationship="Self.FK_Evaluacion_Asistencia" FromRole="Evaluacion" ToRole="Asistencia" />
+        </EntityType>
+        <EntityType Name="Evento">
+          <Key>
+            <PropertyRef Name="eventoID" />
+          </Key>
+          <Property Name="eventoID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="tituloPrincipal" Type="String" MaxLength="200" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="descripcionEvento" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+          <Property Name="categoriaID" Type="Int32" Nullable="false" />
+          <Property Name="ponenteID" Type="Int32" Nullable="false" />
+          <Property Name="Eliminado" Type="Boolean" Nullable="false" />
+          <NavigationProperty Name="Categoria" Relationship="Self.FK_Evento_Categoria" FromRole="Evento" ToRole="Categoria" />
+          <NavigationProperty Name="Ponente" Relationship="Self.FK_Evento_Ponente" FromRole="Evento" ToRole="Ponente" />
+          <NavigationProperty Name="InstanciaEvento" Relationship="Self.FK_Instancia_Evento" FromRole="Evento" ToRole="InstanciaEvento" />
+        </EntityType>
+        <EntityType Name="Inscripcion">
+          <Key>
+            <PropertyRef Name="inscripcionID" />
+          </Key>
+          <Property Name="inscripcionID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="fechaRegistro" Type="DateTime" Nullable="false" Precision="7" />
+          <Property Name="estadoInscripcion" Type="String" MaxLength="20" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="usuarioID" Type="Int32" Nullable="false" />
+          <Property Name="instanciaID" Type="Int32" Nullable="false" />
+          <NavigationProperty Name="Asistencia" Relationship="Self.FK_Asistencia_Inscripcion" FromRole="Inscripcion" ToRole="Asistencia" />
+          <NavigationProperty Name="InstanciaEvento" Relationship="Self.FK_Inscripcion_Instancia" FromRole="Inscripcion" ToRole="InstanciaEvento" />
+          <NavigationProperty Name="Usuario" Relationship="Self.FK_Inscripcion_Usuario" FromRole="Inscripcion" ToRole="Usuario" />
+        </EntityType>
+        <EntityType Name="InstanciaEvento">
+          <Key>
+            <PropertyRef Name="instanciaID" />
+          </Key>
+          <Property Name="instanciaID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="fechaHoraInicio" Type="DateTime" Nullable="false" Precision="7" />
+          <Property Name="fechaHoraFin" Type="DateTime" Nullable="false" Precision="7" />
+          <Property Name="cuposTotal" Type="Int32" Nullable="false" />
+          <Property Name="cuposOcupados" Type="Int32" Nullable="false" />
+          <Property Name="estadoPublicacion" Type="String" MaxLength="20" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="semestreAcademico" Type="String" MaxLength="10" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="eventoID" Type="Int32" Nullable="false" />
+          <Property Name="ambienteID" Type="Int32" Nullable="false" />
+          <NavigationProperty Name="Ambiente" Relationship="Self.FK_Instancia_Ambiente" FromRole="InstanciaEvento" ToRole="Ambiente" />
+          <NavigationProperty Name="Evento" Relationship="Self.FK_Instancia_Evento" FromRole="InstanciaEvento" ToRole="Evento" />
+          <NavigationProperty Name="Inscripcion" Relationship="Self.FK_Inscripcion_Instancia" FromRole="InstanciaEvento" ToRole="Inscripcion" />
+        </EntityType>
+        <EntityType Name="Ponente">
+          <Key>
+            <PropertyRef Name="ponenteID" />
+          </Key>
+          <Property Name="ponenteID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="nombre" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="apellido" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="correoContacto" Type="String" MaxLength="150" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="especialidadTematica" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+          <Property Name="Eliminado" Type="Boolean" Nullable="false" />
+          <NavigationProperty Name="Evento" Relationship="Self.FK_Evento_Ponente" FromRole="Ponente" ToRole="Evento" />
+        </EntityType>
+        <EntityType Name="Sede">
+          <Key>
+            <PropertyRef Name="sedeID" />
+          </Key>
+          <Property Name="sedeID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="nombreSede" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="direccionFisica" Type="String" MaxLength="250" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="Eliminado" Type="Boolean" Nullable="false" />
+          <NavigationProperty Name="Ambiente" Relationship="Self.FK_Ambiente_Sede" FromRole="Sede" ToRole="Ambiente" />
+          <NavigationProperty Name="Usuario" Relationship="Self.FK_Usuario_Sede" FromRole="Sede" ToRole="Usuario" />
+        </EntityType>
+        <EntityType Name="Usuario">
+          <Key>
+            <PropertyRef Name="usuarioID" />
+          </Key>
+          <Property Name="usuarioID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="codigoAsignado" Type="String" MaxLength="20" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="nombre" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="apellido" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="correoInstitucional" Type="String" MaxLength="150" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="contrasenia" Type="String" MaxLength="256" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="rolAcceso" Type="String" MaxLength="20" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="sedeID" Type="Int32" Nullable="false" />
+          <Property Name="carreraID" Type="Int32" />
+          <Property Name="Eliminado" Type="Boolean" Nullable="false" />
+          <NavigationProperty Name="Carrera" Relationship="Self.FK_Usuario_Carrera" FromRole="Usuario" ToRole="Carrera" />
+          <NavigationProperty Name="Inscripcion" Relationship="Self.FK_Inscripcion_Usuario" FromRole="Usuario" ToRole="Inscripcion" />
+          <NavigationProperty Name="Sede" Relationship="Self.FK_Usuario_Sede" FromRole="Usuario" ToRole="Sede" />
+        </EntityType>
+        <Association Name="FK_Ambiente_Sede">
+          <End Role="Sede" Type="Self.Sede" Multiplicity="1" />
+          <End Role="Ambiente" Type="Self.Ambiente" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Sede">
+              <PropertyRef Name="sedeID" />
+            </Principal>
+            <Dependent Role="Ambiente">
+              <PropertyRef Name="sedeID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_Instancia_Ambiente">
+          <End Role="Ambiente" Type="Self.Ambiente" Multiplicity="1" />
+          <End Role="InstanciaEvento" Type="Self.InstanciaEvento" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Ambiente">
+              <PropertyRef Name="ambienteID" />
+            </Principal>
+            <Dependent Role="InstanciaEvento">
+              <PropertyRef Name="ambienteID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_Asistencia_Inscripcion">
+          <End Role="Inscripcion" Type="Self.Inscripcion" Multiplicity="1" />
+          <End Role="Asistencia" Type="Self.Asistencia" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Inscripcion">
+              <PropertyRef Name="inscripcionID" />
+            </Principal>
+            <Dependent Role="Asistencia">
+              <PropertyRef Name="inscripcionID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_Evaluacion_Asistencia">
+          <End Role="Asistencia" Type="Self.Asistencia" Multiplicity="1" />
+          <End Role="Evaluacion" Type="Self.Evaluacion" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Asistencia">
+              <PropertyRef Name="asistenciaID" />
+            </Principal>
+            <Dependent Role="Evaluacion">
+              <PropertyRef Name="asistenciaID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_Usuario_Carrera">
+          <End Role="Carrera" Type="Self.Carrera" Multiplicity="0..1" />
+          <End Role="Usuario" Type="Self.Usuario" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Carrera">
+              <PropertyRef Name="carreraID" />
+            </Principal>
+            <Dependent Role="Usuario">
+              <PropertyRef Name="carreraID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_Evento_Categoria">
+          <End Role="Categoria" Type="Self.Categoria" Multiplicity="1" />
+          <End Role="Evento" Type="Self.Evento" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Categoria">
+              <PropertyRef Name="categoriaID" />
+            </Principal>
+            <Dependent Role="Evento">
+              <PropertyRef Name="categoriaID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_Evento_Ponente">
+          <End Role="Ponente" Type="Self.Ponente" Multiplicity="1" />
+          <End Role="Evento" Type="Self.Evento" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Ponente">
+              <PropertyRef Name="ponenteID" />
+            </Principal>
+            <Dependent Role="Evento">
+              <PropertyRef Name="ponenteID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_Instancia_Evento">
+          <End Role="Evento" Type="Self.Evento" Multiplicity="1" />
+          <End Role="InstanciaEvento" Type="Self.InstanciaEvento" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Evento">
+              <PropertyRef Name="eventoID" />
+            </Principal>
+            <Dependent Role="InstanciaEvento">
+              <PropertyRef Name="eventoID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_Inscripcion_Instancia">
+          <End Role="InstanciaEvento" Type="Self.InstanciaEvento" Multiplicity="1" />
+          <End Role="Inscripcion" Type="Self.Inscripcion" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="InstanciaEvento">
+              <PropertyRef Name="instanciaID" />
+            </Principal>
+            <Dependent Role="Inscripcion">
+              <PropertyRef Name="instanciaID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_Inscripcion_Usuario">
+          <End Role="Usuario" Type="Self.Usuario" Multiplicity="1" />
+          <End Role="Inscripcion" Type="Self.Inscripcion" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Usuario">
+              <PropertyRef Name="usuarioID" />
+            </Principal>
+            <Dependent Role="Inscripcion">
+              <PropertyRef Name="usuarioID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_Usuario_Sede">
+          <End Role="Sede" Type="Self.Sede" Multiplicity="1" />
+          <End Role="Usuario" Type="Self.Usuario" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Sede">
+              <PropertyRef Name="sedeID" />
+            </Principal>
+            <Dependent Role="Usuario">
+              <PropertyRef Name="sedeID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityContainer Name="GestionEventosAcademicosEntities1" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="Ambiente" EntityType="Self.Ambiente" />
+          <EntitySet Name="Asistencia" EntityType="Self.Asistencia" />
+          <EntitySet Name="Carrera" EntityType="Self.Carrera" />
+          <EntitySet Name="Categoria" EntityType="Self.Categoria" />
+          <EntitySet Name="Evaluacion" EntityType="Self.Evaluacion" />
+          <EntitySet Name="Evento" EntityType="Self.Evento" />
+          <EntitySet Name="Inscripcion" EntityType="Self.Inscripcion" />
+          <EntitySet Name="InstanciaEvento" EntityType="Self.InstanciaEvento" />
+          <EntitySet Name="Ponente" EntityType="Self.Ponente" />
+          <EntitySet Name="Sede" EntityType="Self.Sede" />
+          <EntitySet Name="Usuario" EntityType="Self.Usuario" />
+          <AssociationSet Name="FK_Ambiente_Sede" Association="Self.FK_Ambiente_Sede">
+            <End Role="Sede" EntitySet="Sede" />
+            <End Role="Ambiente" EntitySet="Ambiente" />
+          </AssociationSet>
+          <AssociationSet Name="FK_Instancia_Ambiente" Association="Self.FK_Instancia_Ambiente">
+            <End Role="Ambiente" EntitySet="Ambiente" />
+            <End Role="InstanciaEvento" EntitySet="InstanciaEvento" />
+          </AssociationSet>
+          <AssociationSet Name="FK_Asistencia_Inscripcion" Association="Self.FK_Asistencia_Inscripcion">
+            <End Role="Inscripcion" EntitySet="Inscripcion" />
+            <End Role="Asistencia" EntitySet="Asistencia" />
+          </AssociationSet>
+          <AssociationSet Name="FK_Evaluacion_Asistencia" Association="Self.FK_Evaluacion_Asistencia">
+            <End Role="Asistencia" EntitySet="Asistencia" />
+            <End Role="Evaluacion" EntitySet="Evaluacion" />
+          </AssociationSet>
+          <AssociationSet Name="FK_Usuario_Carrera" Association="Self.FK_Usuario_Carrera">
+            <End Role="Carrera" EntitySet="Carrera" />
+            <End Role="Usuario" EntitySet="Usuario" />
+          </AssociationSet>
+          <AssociationSet Name="FK_Evento_Categoria" Association="Self.FK_Evento_Categoria">
+            <End Role="Categoria" EntitySet="Categoria" />
+            <End Role="Evento" EntitySet="Evento" />
+          </AssociationSet>
+          <AssociationSet Name="FK_Evento_Ponente" Association="Self.FK_Evento_Ponente">
+            <End Role="Ponente" EntitySet="Ponente" />
+            <End Role="Evento" EntitySet="Evento" />
+          </AssociationSet>
+          <AssociationSet Name="FK_Instancia_Evento" Association="Self.FK_Instancia_Evento">
+            <End Role="Evento" EntitySet="Evento" />
+            <End Role="InstanciaEvento" EntitySet="InstanciaEvento" />
+          </AssociationSet>
+          <AssociationSet Name="FK_Inscripcion_Instancia" Association="Self.FK_Inscripcion_Instancia">
+            <End Role="InstanciaEvento" EntitySet="InstanciaEvento" />
+            <End Role="Inscripcion" EntitySet="Inscripcion" />
+          </AssociationSet>
+          <AssociationSet Name="FK_Inscripcion_Usuario" Association="Self.FK_Inscripcion_Usuario">
+            <End Role="Usuario" EntitySet="Usuario" />
+            <End Role="Inscripcion" EntitySet="Inscripcion" />
+          </AssociationSet>
+          <AssociationSet Name="FK_Usuario_Sede" Association="Self.FK_Usuario_Sede">
+            <End Role="Sede" EntitySet="Sede" />
+            <End Role="Usuario" EntitySet="Usuario" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="GestionEventosAcademicosModelStoreContainer" CdmEntityContainer="GestionEventosAcademicosEntities1">
+          <EntitySetMapping Name="Ambiente">
+            <EntityTypeMapping TypeName="GestionEventosAcademicosModel.Ambiente">
+              <MappingFragment StoreEntitySet="Ambiente">
+                <ScalarProperty Name="ambienteID" ColumnName="ambienteID" />
+                <ScalarProperty Name="nombreAmbiente" ColumnName="nombreAmbiente" />
+                <ScalarProperty Name="capacidadMaxima" ColumnName="capacidadMaxima" />
+                <ScalarProperty Name="sedeID" ColumnName="sedeID" />
+                <ScalarProperty Name="Eliminado" ColumnName="Eliminado" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Asistencia">
+            <EntityTypeMapping TypeName="GestionEventosAcademicosModel.Asistencia">
+              <MappingFragment StoreEntitySet="Asistencia">
+                <ScalarProperty Name="asistenciaID" ColumnName="asistenciaID" />
+                <ScalarProperty Name="fechaHoraCheckIn" ColumnName="fechaHoraCheckIn" />
+                <ScalarProperty Name="validacionPresencial" ColumnName="validacionPresencial" />
+                <ScalarProperty Name="inscripcionID" ColumnName="inscripcionID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Carrera">
+            <EntityTypeMapping TypeName="GestionEventosAcademicosModel.Carrera">
+              <MappingFragment StoreEntitySet="Carrera">
+                <ScalarProperty Name="carreraID" ColumnName="carreraID" />
+                <ScalarProperty Name="nombreCarrera" ColumnName="nombreCarrera" />
+                <ScalarProperty Name="facultad" ColumnName="facultad" />
+                <ScalarProperty Name="Eliminado" ColumnName="Eliminado" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Categoria">
+            <EntityTypeMapping TypeName="GestionEventosAcademicosModel.Categoria">
+              <MappingFragment StoreEntitySet="Categoria">
+                <ScalarProperty Name="categoriaID" ColumnName="categoriaID" />
+                <ScalarProperty Name="nombreCategoria" ColumnName="nombreCategoria" />
+                <ScalarProperty Name="Eliminado" ColumnName="Eliminado" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Evaluacion">
+            <EntityTypeMapping TypeName="GestionEventosAcademicosModel.Evaluacion">
+              <MappingFragment StoreEntitySet="Evaluacion">
+                <ScalarProperty Name="evaluacionID" ColumnName="evaluacionID" />
+                <ScalarProperty Name="calificacionEstrella" ColumnName="calificacionEstrella" />
+                <ScalarProperty Name="comentarioFeedback" ColumnName="comentarioFeedback" />
+                <ScalarProperty Name="fechaEmision" ColumnName="fechaEmision" />
+                <ScalarProperty Name="asistenciaID" ColumnName="asistenciaID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Evento">
+            <EntityTypeMapping TypeName="GestionEventosAcademicosModel.Evento">
+              <MappingFragment StoreEntitySet="Evento">
+                <ScalarProperty Name="eventoID" ColumnName="eventoID" />
+                <ScalarProperty Name="tituloPrincipal" ColumnName="tituloPrincipal" />
+                <ScalarProperty Name="descripcionEvento" ColumnName="descripcionEvento" />
+                <ScalarProperty Name="categoriaID" ColumnName="categoriaID" />
+                <ScalarProperty Name="ponenteID" ColumnName="ponenteID" />
+                <ScalarProperty Name="Eliminado" ColumnName="Eliminado" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Inscripcion">
+            <EntityTypeMapping TypeName="GestionEventosAcademicosModel.Inscripcion">
+              <MappingFragment StoreEntitySet="Inscripcion">
+                <ScalarProperty Name="inscripcionID" ColumnName="inscripcionID" />
+                <ScalarProperty Name="fechaRegistro" ColumnName="fechaRegistro" />
+                <ScalarProperty Name="estadoInscripcion" ColumnName="estadoInscripcion" />
+                <ScalarProperty Name="usuarioID" ColumnName="usuarioID" />
+                <ScalarProperty Name="instanciaID" ColumnName="instanciaID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="InstanciaEvento">
+            <EntityTypeMapping TypeName="GestionEventosAcademicosModel.InstanciaEvento">
+              <MappingFragment StoreEntitySet="InstanciaEvento">
+                <ScalarProperty Name="instanciaID" ColumnName="instanciaID" />
+                <ScalarProperty Name="fechaHoraInicio" ColumnName="fechaHoraInicio" />
+                <ScalarProperty Name="fechaHoraFin" ColumnName="fechaHoraFin" />
+                <ScalarProperty Name="cuposTotal" ColumnName="cuposTotal" />
+                <ScalarProperty Name="cuposOcupados" ColumnName="cuposOcupados" />
+                <ScalarProperty Name="estadoPublicacion" ColumnName="estadoPublicacion" />
+                <ScalarProperty Name="semestreAcademico" ColumnName="semestreAcademico" />
+                <ScalarProperty Name="eventoID" ColumnName="eventoID" />
+                <ScalarProperty Name="ambienteID" ColumnName="ambienteID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Ponente">
+            <EntityTypeMapping TypeName="GestionEventosAcademicosModel.Ponente">
+              <MappingFragment StoreEntitySet="Ponente">
+                <ScalarProperty Name="ponenteID" ColumnName="ponenteID" />
+                <ScalarProperty Name="nombre" ColumnName="nombre" />
+                <ScalarProperty Name="apellido" ColumnName="apellido" />
+                <ScalarProperty Name="correoContacto" ColumnName="correoContacto" />
+                <ScalarProperty Name="especialidadTematica" ColumnName="especialidadTematica" />
+                <ScalarProperty Name="Eliminado" ColumnName="Eliminado" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Sede">
+            <EntityTypeMapping TypeName="GestionEventosAcademicosModel.Sede">
+              <MappingFragment StoreEntitySet="Sede">
+                <ScalarProperty Name="sedeID" ColumnName="sedeID" />
+                <ScalarProperty Name="nombreSede" ColumnName="nombreSede" />
+                <ScalarProperty Name="direccionFisica" ColumnName="direccionFisica" />
+                <ScalarProperty Name="Eliminado" ColumnName="Eliminado" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Usuario">
+            <EntityTypeMapping TypeName="GestionEventosAcademicosModel.Usuario">
+              <MappingFragment StoreEntitySet="Usuario">
+                <ScalarProperty Name="usuarioID" ColumnName="usuarioID" />
+                <ScalarProperty Name="codigoAsignado" ColumnName="codigoAsignado" />
+                <ScalarProperty Name="nombre" ColumnName="nombre" />
+                <ScalarProperty Name="apellido" ColumnName="apellido" />
+                <ScalarProperty Name="correoInstitucional" ColumnName="correoInstitucional" />
+                <ScalarProperty Name="contrasenia" ColumnName="contrasenia" />
+                <ScalarProperty Name="rolAcceso" ColumnName="rolAcceso" />
+                <ScalarProperty Name="sedeID" ColumnName="sedeID" />
+                <ScalarProperty Name="carreraID" ColumnName="carreraID" />
+                <ScalarProperty Name="Eliminado" ColumnName="Eliminado" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="false" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="false" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="Ninguno" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>

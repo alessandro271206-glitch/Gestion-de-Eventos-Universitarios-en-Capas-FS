@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="669e0866d0b946cfad90be7f593bd755" Name="Diagram1">
+        <EntityTypeShape EntityType="GestionEventosAcademicosModel.Ambiente" Width="1.5" PointX="3" PointY="5.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="GestionEventosAcademicosModel.Asistencia" Width="1.5" PointX="9.75" PointY="3.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="GestionEventosAcademicosModel.Carrera" Width="1.5" PointX="5.375" PointY="1.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="GestionEventosAcademicosModel.Categoria" Width="1.5" PointX="9.75" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="GestionEventosAcademicosModel.Evaluacion" Width="1.5" PointX="12" PointY="3.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="GestionEventosAcademicosModel.Evento" Width="1.5" PointX="7.625" PointY="5.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="GestionEventosAcademicosModel.Inscripcion" Width="1.5" PointX="7.5" PointY="3.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="GestionEventosAcademicosModel.InstanciaEvento" Width="1.5" PointX="5.25" PointY="4.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="GestionEventosAcademicosModel.Ponente" Width="1.5" PointX="12" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="GestionEventosAcademicosModel.Sede" Width="1.5" PointX="0.75" PointY="5.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="GestionEventosAcademicosModel.Usuario" Width="1.5" PointX="3" PointY="1.375" IsExpanded="true" />
+        <AssociationConnector Association="GestionEventosAcademicosModel.FK_Ambiente_Sede" ManuallyRouted="false" />
+        <AssociationConnector Association="GestionEventosAcademicosModel.FK_Instancia_Ambiente" ManuallyRouted="false" />
+        <AssociationConnector Association="GestionEventosAcademicosModel.FK_Asistencia_Inscripcion" ManuallyRouted="false" />
+        <AssociationConnector Association="GestionEventosAcademicosModel.FK_Evaluacion_Asistencia" ManuallyRouted="false" />
+        <AssociationConnector Association="GestionEventosAcademicosModel.FK_Usuario_Carrera" ManuallyRouted="false" />
+        <AssociationConnector Association="GestionEventosAcademicosModel.FK_Evento_Categoria" ManuallyRouted="false" />
+        <AssociationConnector Association="GestionEventosAcademicosModel.FK_Evento_Ponente" ManuallyRouted="false" />
+        <AssociationConnector Association="GestionEventosAcademicosModel.FK_Instancia_Evento" ManuallyRouted="false" />
+        <AssociationConnector Association="GestionEventosAcademicosModel.FK_Inscripcion_Instancia" ManuallyRouted="false" />
+        <AssociationConnector Association="GestionEventosAcademicosModel.FK_Inscripcion_Usuario" ManuallyRouted="false" />
+        <AssociationConnector Association="GestionEventosAcademicosModel.FK_Usuario_Sede" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

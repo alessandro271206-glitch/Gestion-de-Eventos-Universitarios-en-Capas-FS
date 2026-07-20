@@ -1,0 +1,15 @@
+C:\Users\User\Downloads\Prototipo_TF_reportes_corregidos\Prototipo\CapaNegocios\bin\Debug\CapaNegocios.dll.config
+C:\Users\User\Downloads\Prototipo_TF_reportes_corregidos\Prototipo\CapaNegocios\bin\Debug\CapaNegocios.dll
+C:\Users\User\Downloads\Prototipo_TF_reportes_corregidos\Prototipo\CapaNegocios\bin\Debug\CapaNegocios.pdb
+C:\Users\User\Downloads\Prototipo_TF_reportes_corregidos\Prototipo\CapaNegocios\bin\Debug\CapaDatos.dll
+C:\Users\User\Downloads\Prototipo_TF_reportes_corregidos\Prototipo\CapaNegocios\bin\Debug\EntityFramework.dll
+C:\Users\User\Downloads\Prototipo_TF_reportes_corregidos\Prototipo\CapaNegocios\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\User\Downloads\Prototipo_TF_reportes_corregidos\Prototipo\CapaNegocios\bin\Debug\CapaDatos.pdb
+C:\Users\User\Downloads\Prototipo_TF_reportes_corregidos\Prototipo\CapaNegocios\bin\Debug\CapaDatos.dll.config
+C:\Users\User\Downloads\Prototipo_TF_reportes_corregidos\Prototipo\CapaNegocios\bin\Debug\EntityFramework.xml
+C:\Users\User\Downloads\Prototipo_TF_reportes_corregidos\Prototipo\CapaNegocios\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\User\Downloads\Prototipo_TF_reportes_corregidos\Prototipo\CapaNegocios\obj\Debug\CapaNegocios.csproj.AssemblyReference.cache
+C:\Users\User\Downloads\Prototipo_TF_reportes_corregidos\Prototipo\CapaNegocios\obj\Debug\CapaNegocios.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\Prototipo_TF_reportes_corregidos\Prototipo\CapaNegocios\obj\Debug\CapaNego.1D246B3C.Up2Date
+C:\Users\User\Downloads\Prototipo_TF_reportes_corregidos\Prototipo\CapaNegocios\obj\Debug\CapaNegocios.dll
+C:\Users\User\Downloads\Prototipo_TF_reportes_corregidos\Prototipo\CapaNegocios\obj\Debug\CapaNegocios.pdb

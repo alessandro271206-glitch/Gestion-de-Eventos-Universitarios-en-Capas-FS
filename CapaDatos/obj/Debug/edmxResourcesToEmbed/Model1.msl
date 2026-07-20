@@ -1,0 +1,132 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="GestionEventosAcademicosModelStoreContainer" CdmEntityContainer="GestionEventosAcademicosEntities1">
+    <EntitySetMapping Name="Ambiente">
+      <EntityTypeMapping TypeName="GestionEventosAcademicosModel.Ambiente">
+        <MappingFragment StoreEntitySet="Ambiente">
+          <ScalarProperty Name="ambienteID" ColumnName="ambienteID" />
+          <ScalarProperty Name="nombreAmbiente" ColumnName="nombreAmbiente" />
+          <ScalarProperty Name="capacidadMaxima" ColumnName="capacidadMaxima" />
+          <ScalarProperty Name="sedeID" ColumnName="sedeID" />
+          <ScalarProperty Name="Eliminado" ColumnName="Eliminado" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Asistencia">
+      <EntityTypeMapping TypeName="GestionEventosAcademicosModel.Asistencia">
+        <MappingFragment StoreEntitySet="Asistencia">
+          <ScalarProperty Name="asistenciaID" ColumnName="asistenciaID" />
+          <ScalarProperty Name="fechaHoraCheckIn" ColumnName="fechaHoraCheckIn" />
+          <ScalarProperty Name="validacionPresencial" ColumnName="validacionPresencial" />
+          <ScalarProperty Name="inscripcionID" ColumnName="inscripcionID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Carrera">
+      <EntityTypeMapping TypeName="GestionEventosAcademicosModel.Carrera">
+        <MappingFragment StoreEntitySet="Carrera">
+          <ScalarProperty Name="carreraID" ColumnName="carreraID" />
+          <ScalarProperty Name="nombreCarrera" ColumnName="nombreCarrera" />
+          <ScalarProperty Name="facultad" ColumnName="facultad" />
+          <ScalarProperty Name="Eliminado" ColumnName="Eliminado" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Categoria">
+      <EntityTypeMapping TypeName="GestionEventosAcademicosModel.Categoria">
+        <MappingFragment StoreEntitySet="Categoria">
+          <ScalarProperty Name="categoriaID" ColumnName="categoriaID" />
+          <ScalarProperty Name="nombreCategoria" ColumnName="nombreCategoria" />
+          <ScalarProperty Name="Eliminado" ColumnName="Eliminado" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Evaluacion">
+      <EntityTypeMapping TypeName="GestionEventosAcademicosModel.Evaluacion">
+        <MappingFragment StoreEntitySet="Evaluacion">
+          <ScalarProperty Name="evaluacionID" ColumnName="evaluacionID" />
+          <ScalarProperty Name="calificacionEstrella" ColumnName="calificacionEstrella" />
+          <ScalarProperty Name="comentarioFeedback" ColumnName="comentarioFeedback" />
+          <ScalarProperty Name="fechaEmision" ColumnName="fechaEmision" />
+          <ScalarProperty Name="asistenciaID" ColumnName="asistenciaID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Evento">
+      <EntityTypeMapping TypeName="GestionEventosAcademicosModel.Evento">
+        <MappingFragment StoreEntitySet="Evento">
+          <ScalarProperty Name="eventoID" ColumnName="eventoID" />
+          <ScalarProperty Name="tituloPrincipal" ColumnName="tituloPrincipal" />
+          <ScalarProperty Name="descripcionEvento" ColumnName="descripcionEvento" />
+          <ScalarProperty Name="categoriaID" ColumnName="categoriaID" />
+          <ScalarProperty Name="ponenteID" ColumnName="ponenteID" />
+          <ScalarProperty Name="Eliminado" ColumnName="Eliminado" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Inscripcion">
+      <EntityTypeMapping TypeName="GestionEventosAcademicosModel.Inscripcion">
+        <MappingFragment StoreEntitySet="Inscripcion">
+          <ScalarProperty Name="inscripcionID" ColumnName="inscripcionID" />
+          <ScalarProperty Name="fechaRegistro" ColumnName="fechaRegistro" />
+          <ScalarProperty Name="estadoInscripcion" ColumnName="estadoInscripcion" />
+          <ScalarProperty Name="usuarioID" ColumnName="usuarioID" />
+          <ScalarProperty Name="instanciaID" ColumnName="instanciaID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="InstanciaEvento">
+      <EntityTypeMapping TypeName="GestionEventosAcademicosModel.InstanciaEvento">
+        <MappingFragment StoreEntitySet="InstanciaEvento">
+          <ScalarProperty Name="instanciaID" ColumnName="instanciaID" />
+          <ScalarProperty Name="fechaHoraInicio" ColumnName="fechaHoraInicio" />
+          <ScalarProperty Name="fechaHoraFin" ColumnName="fechaHoraFin" />
+          <ScalarProperty Name="cuposTotal" ColumnName="cuposTotal" />
+          <ScalarProperty Name="cuposOcupados" ColumnName="cuposOcupados" />
+          <ScalarProperty Name="estadoPublicacion" ColumnName="estadoPublicacion" />
+          <ScalarProperty Name="semestreAcademico" ColumnName="semestreAcademico" />
+          <ScalarProperty Name="eventoID" ColumnName="eventoID" />
+          <ScalarProperty Name="ambienteID" ColumnName="ambienteID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Ponente">
+      <EntityTypeMapping TypeName="GestionEventosAcademicosModel.Ponente">
+        <MappingFragment StoreEntitySet="Ponente">
+          <ScalarProperty Name="ponenteID" ColumnName="ponenteID" />
+          <ScalarProperty Name="nombre" ColumnName="nombre" />
+          <ScalarProperty Name="apellido" ColumnName="apellido" />
+          <ScalarProperty Name="correoContacto" ColumnName="correoContacto" />
+          <ScalarProperty Name="especialidadTematica" ColumnName="especialidadTematica" />
+          <ScalarProperty Name="Eliminado" ColumnName="Eliminado" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Sede">
+      <EntityTypeMapping TypeName="GestionEventosAcademicosModel.Sede">
+        <MappingFragment StoreEntitySet="Sede">
+          <ScalarProperty Name="sedeID" ColumnName="sedeID" />
+          <ScalarProperty Name="nombreSede" ColumnName="nombreSede" />
+          <ScalarProperty Name="direccionFisica" ColumnName="direccionFisica" />
+          <ScalarProperty Name="Eliminado" ColumnName="Eliminado" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Usuario">
+      <EntityTypeMapping TypeName="GestionEventosAcademicosModel.Usuario">
+        <MappingFragment StoreEntitySet="Usuario">
+          <ScalarProperty Name="usuarioID" ColumnName="usuarioID" />
+          <ScalarProperty Name="codigoAsignado" ColumnName="codigoAsignado" />
+          <ScalarProperty Name="nombre" ColumnName="nombre" />
+          <ScalarProperty Name="apellido" ColumnName="apellido" />
+          <ScalarProperty Name="correoInstitucional" ColumnName="correoInstitucional" />
+          <ScalarProperty Name="contrasenia" ColumnName="contrasenia" />
+          <ScalarProperty Name="rolAcceso" ColumnName="rolAcceso" />
+          <ScalarProperty Name="sedeID" ColumnName="sedeID" />
+          <ScalarProperty Name="carreraID" ColumnName="carreraID" />
+          <ScalarProperty Name="Eliminado" ColumnName="Eliminado" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>

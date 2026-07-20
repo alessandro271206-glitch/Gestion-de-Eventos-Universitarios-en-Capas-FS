@@ -1,0 +1,248 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Downloads\\Prototipo_TF_reportes_corregidos\\Prototipo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{67543780-F18B-445B-9757-D4ADAAA3C274}|CapaPresentacion\\CapaPresentacion.csproj|c:\\users\\user\\downloads\\prototipo_tf_reportes_corregidos\\prototipo\\capapresentacion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67543780-F18B-445B-9757-D4ADAAA3C274}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{149C5808-7FDE-42C7-8A80-8CA57760513F}|CapaDatos\\CapaDatos.csproj|c:\\users\\user\\downloads\\prototipo_tf_reportes_corregidos\\prototipo\\capadatos\\model1.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{149C5808-7FDE-42C7-8A80-8CA57760513F}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\model1.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{149C5808-7FDE-42C7-8A80-8CA57760513F}|CapaDatos\\CapaDatos.csproj|c:\\users\\user\\downloads\\prototipo_tf_reportes_corregidos\\prototipo\\capadatos\\dcarrera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{149C5808-7FDE-42C7-8A80-8CA57760513F}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\dcarrera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67543780-F18B-445B-9757-D4ADAAA3C274}|CapaPresentacion\\CapaPresentacion.csproj|c:\\users\\user\\downloads\\prototipo_tf_reportes_corregidos\\prototipo\\capapresentacion\\forminstanciaevento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{67543780-F18B-445B-9757-D4ADAAA3C274}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\forminstanciaevento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67543780-F18B-445B-9757-D4ADAAA3C274}|CapaPresentacion\\CapaPresentacion.csproj|c:\\users\\user\\downloads\\prototipo_tf_reportes_corregidos\\prototipo\\capapresentacion\\formreporte5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{67543780-F18B-445B-9757-D4ADAAA3C274}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\formreporte5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67543780-F18B-445B-9757-D4ADAAA3C274}|CapaPresentacion\\CapaPresentacion.csproj|c:\\users\\user\\downloads\\prototipo_tf_reportes_corregidos\\prototipo\\capapresentacion\\formreporte3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{67543780-F18B-445B-9757-D4ADAAA3C274}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\formreporte3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67543780-F18B-445B-9757-D4ADAAA3C274}|CapaPresentacion\\CapaPresentacion.csproj|c:\\users\\user\\downloads\\prototipo_tf_reportes_corregidos\\prototipo\\capapresentacion\\formreporte2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{67543780-F18B-445B-9757-D4ADAAA3C274}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\formreporte2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67543780-F18B-445B-9757-D4ADAAA3C274}|CapaPresentacion\\CapaPresentacion.csproj|c:\\users\\user\\downloads\\prototipo_tf_reportes_corregidos\\prototipo\\capapresentacion\\formreporte1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{67543780-F18B-445B-9757-D4ADAAA3C274}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\formreporte1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67543780-F18B-445B-9757-D4ADAAA3C274}|CapaPresentacion\\CapaPresentacion.csproj|c:\\users\\user\\downloads\\prototipo_tf_reportes_corregidos\\prototipo\\capapresentacion\\formevento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{67543780-F18B-445B-9757-D4ADAAA3C274}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\formevento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67543780-F18B-445B-9757-D4ADAAA3C274}|CapaPresentacion\\CapaPresentacion.csproj|c:\\users\\user\\downloads\\prototipo_tf_reportes_corregidos\\prototipo\\capapresentacion\\formincripcionevento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{67543780-F18B-445B-9757-D4ADAAA3C274}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\formincripcionevento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67543780-F18B-445B-9757-D4ADAAA3C274}|CapaPresentacion\\CapaPresentacion.csproj|c:\\users\\user\\downloads\\prototipo_tf_reportes_corregidos\\prototipo\\capapresentacion\\formopinion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{67543780-F18B-445B-9757-D4ADAAA3C274}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\formopinion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67543780-F18B-445B-9757-D4ADAAA3C274}|CapaPresentacion\\CapaPresentacion.csproj|c:\\users\\user\\downloads\\prototipo_tf_reportes_corregidos\\prototipo\\capapresentacion\\formvereventos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{67543780-F18B-445B-9757-D4ADAAA3C274}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\formvereventos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67543780-F18B-445B-9757-D4ADAAA3C274}|CapaPresentacion\\CapaPresentacion.csproj|c:\\users\\user\\downloads\\prototipo_tf_reportes_corregidos\\prototipo\\capapresentacion\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{67543780-F18B-445B-9757-D4ADAAA3C274}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF4E82C-C285-4413-A7F3-3393784A60BD}|CapaNegocios\\CapaNegocios.csproj|C:\\Users\\User\\Downloads\\Prototipo_TF_reportes_corregidos\\Prototipo\\capanegocios\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{DCF4E82C-C285-4413-A7F3-3393784A60BD}|CapaNegocios\\CapaNegocios.csproj|solutionrelative:capanegocios\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Prototipo_TF_reportes_corregidos\\Prototipo\\CapaPresentacion\\Program.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Prototipo_TF_reportes_corregidos\\Prototipo\\CapaPresentacion\\Program.cs*",
+              "RelativeToolTip": "CapaPresentacion\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T20:12:57.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Model1.Context.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Prototipo_TF_reportes_corregidos\\Prototipo\\CapaDatos\\Model1.Context.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\Model1.Context.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Prototipo_TF_reportes_corregidos\\Prototipo\\CapaDatos\\Model1.Context.cs",
+              "RelativeToolTip": "CapaDatos\\Model1.Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T20:11:53.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DCarrera.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Prototipo_TF_reportes_corregidos\\Prototipo\\CapaDatos\\DCarrera.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\DCarrera.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Prototipo_TF_reportes_corregidos\\Prototipo\\CapaDatos\\DCarrera.cs",
+              "RelativeToolTip": "CapaDatos\\DCarrera.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T20:11:48.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormInstanciaEvento.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Prototipo_TF_reportes_corregidos\\Prototipo\\CapaPresentacion\\FormInstanciaEvento.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FormInstanciaEvento.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Prototipo_TF_reportes_corregidos\\Prototipo\\CapaPresentacion\\FormInstanciaEvento.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\FormInstanciaEvento.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T20:11:39.057Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FormEvento.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Prototipo_TF_reportes_corregidos\\Prototipo\\CapaPresentacion\\FormEvento.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FormEvento.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Prototipo_TF_reportes_corregidos\\Prototipo\\CapaPresentacion\\FormEvento.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\FormEvento.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T20:11:38.317Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormIncripcionEvento.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Prototipo_TF_reportes_corregidos\\Prototipo\\CapaPresentacion\\FormIncripcionEvento.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FormIncripcionEvento.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Prototipo_TF_reportes_corregidos\\Prototipo\\CapaPresentacion\\FormIncripcionEvento.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\FormIncripcionEvento.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T20:11:37.534Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormReporte2.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Prototipo_TF_reportes_corregidos\\Prototipo\\CapaPresentacion\\FormReporte2.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FormReporte2.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Prototipo_TF_reportes_corregidos\\Prototipo\\CapaPresentacion\\FormReporte2.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\FormReporte2.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T20:11:36.313Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormReporte1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Prototipo_TF_reportes_corregidos\\Prototipo\\CapaPresentacion\\FormReporte1.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FormReporte1.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Prototipo_TF_reportes_corregidos\\Prototipo\\CapaPresentacion\\FormReporte1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\FormReporte1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T20:11:35.001Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormReporte3.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Prototipo_TF_reportes_corregidos\\Prototipo\\CapaPresentacion\\FormReporte3.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FormReporte3.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Prototipo_TF_reportes_corregidos\\Prototipo\\CapaPresentacion\\FormReporte3.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\FormReporte3.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T20:11:33.859Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormReporte5.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Prototipo_TF_reportes_corregidos\\Prototipo\\CapaPresentacion\\FormReporte5.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FormReporte5.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Prototipo_TF_reportes_corregidos\\Prototipo\\CapaPresentacion\\FormReporte5.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\FormReporte5.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T20:11:32.077Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FormOpinion.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Prototipo_TF_reportes_corregidos\\Prototipo\\CapaPresentacion\\FormOpinion.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FormOpinion.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Prototipo_TF_reportes_corregidos\\Prototipo\\CapaPresentacion\\FormOpinion.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\FormOpinion.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T20:11:36.924Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FormVerEventos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Prototipo_TF_reportes_corregidos\\Prototipo\\CapaPresentacion\\FormVerEventos.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FormVerEventos.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Prototipo_TF_reportes_corregidos\\Prototipo\\CapaPresentacion\\FormVerEventos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\FormVerEventos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T20:11:32.691Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Prototipo_TF_reportes_corregidos\\Prototipo\\CapaPresentacion\\App.config",
+              "RelativeDocumentMoniker": "CapaPresentacion\\App.config",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Prototipo_TF_reportes_corregidos\\Prototipo\\CapaPresentacion\\App.config",
+              "RelativeToolTip": "CapaPresentacion\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-07-05T04:17:40.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Prototipo_TF_reportes_corregidos\\Prototipo\\CapaNegocios\\App.config",
+              "RelativeDocumentMoniker": "CapaNegocios\\App.config",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Prototipo_TF_reportes_corregidos\\Prototipo\\CapaNegocios\\App.config",
+              "RelativeToolTip": "CapaNegocios\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-07-05T04:17:35.581Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

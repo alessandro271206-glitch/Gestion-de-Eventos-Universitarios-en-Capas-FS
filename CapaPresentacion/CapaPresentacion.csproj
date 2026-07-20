@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\EntityFramework.6.5.2\build\EntityFramework.props" Condition="Exists('..\packages\EntityFramework.6.5.2\build\EntityFramework.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{67543780-F18B-445B-9757-D4ADAAA3C274}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>CapaPresentacion</RootNamespace>
+    <AssemblyName>CapaPresentacion</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.5.2\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.5.2\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="FormAdminMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormAdminMenu.Designer.cs">
+      <DependentUpon>FormAdminMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormAmbiente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormAmbiente.Designer.cs">
+      <DependentUpon>FormAmbiente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormEvento.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormEvento.Designer.cs">
+      <DependentUpon>FormEvento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EstiloWeb.cs" />
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormEventosParaFeedbacks.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormEventosParaFeedbacks.Designer.cs">
+      <DependentUpon>FormEventosParaFeedbacks.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormIncripcionEvento.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormIncripcionEvento.Designer.cs">
+      <DependentUpon>FormIncripcionEvento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormInstanciaEvento.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormInstanciaEvento.Designer.cs">
+      <DependentUpon>FormInstanciaEvento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormOpinion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormOpinion.Designer.cs">
+      <DependentUpon>FormOpinion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReporte1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReporte1.Designer.cs">
+      <DependentUpon>FormReporte1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReporte2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReporte2.Designer.cs">
+      <DependentUpon>FormReporte2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReporte3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReporte3.Designer.cs">
+      <DependentUpon>FormReporte3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReporte4.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReporte4.Designer.cs">
+      <DependentUpon>FormReporte4.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReporte5.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReporte5.Designer.cs">
+      <DependentUpon>FormReporte5.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormVerEventos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormVerEventos.Designer.cs">
+      <DependentUpon>FormVerEventos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Menu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Menu.Designer.cs">
+      <DependentUpon>Menu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MenuAlumno.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MenuAlumno.Designer.cs">
+      <DependentUpon>MenuAlumno.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MenuCoordinador.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MenuCoordinador.Designer.cs">
+      <DependentUpon>MenuCoordinador.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="FormAdminMenu.resx">
+      <DependentUpon>FormAdminMenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormAmbiente.resx">
+      <DependentUpon>FormAmbiente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormEvento.resx">
+      <DependentUpon>FormEvento.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormEventosParaFeedbacks.resx">
+      <DependentUpon>FormEventosParaFeedbacks.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormIncripcionEvento.resx">
+      <DependentUpon>FormIncripcionEvento.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormInstanciaEvento.resx">
+      <DependentUpon>FormInstanciaEvento.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormOpinion.resx">
+      <DependentUpon>FormOpinion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReporte1.resx">
+      <DependentUpon>FormReporte1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReporte2.resx">
+      <DependentUpon>FormReporte2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReporte3.resx">
+      <DependentUpon>FormReporte3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReporte4.resx">
+      <DependentUpon>FormReporte4.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReporte5.resx">
+      <DependentUpon>FormReporte5.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormVerEventos.resx">
+      <DependentUpon>FormVerEventos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Menu.resx">
+      <DependentUpon>Menu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MenuAlumno.resx">
+      <DependentUpon>MenuAlumno.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MenuCoordinador.resx">
+      <DependentUpon>MenuCoordinador.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CapaDatos\CapaDatos.csproj">
+      <Project>{149c5808-7fde-42c7-8a80-8ca57760513f}</Project>
+      <Name>CapaDatos</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CapaNegocios\CapaNegocios.csproj">
+      <Project>{dcf4e82c-c285-4413-a7f3-3393784a60bd}</Project>
+      <Name>CapaNegocios</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Este proyecto hace referencia a los paquetes NuGet que faltan en este equipo. Use la restauración de paquetes NuGet para descargarlos. Para obtener más información, consulte http://go.microsoft.com/fwlink/?LinkID=322105. El archivo que falta es {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\EntityFramework.6.5.2\build\EntityFramework.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.5.2\build\EntityFramework.props'))" />
+    <Error Condition="!Exists('..\packages\EntityFramework.6.5.2\build\EntityFramework.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.5.2\build\EntityFramework.targets'))" />
+  </Target>
+  <Import Project="..\packages\EntityFramework.6.5.2\build\EntityFramework.targets" Condition="Exists('..\packages\EntityFramework.6.5.2\build\EntityFramework.targets')" />
+</Project>
